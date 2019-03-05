@@ -1,5 +1,9 @@
 Welcome to the abbreviation wiki! Here you can see some example combinations with explanations.
 
+# How to Use
+
+You can find a detailed description on how to use abbreviation in the [README](https://github.com/Chromecube/abbreviation/blob/master/README.md#how-to-use) file.
+
 # Overview
 
 Each combination consists of two parts: `:init` and `:run`. As the names may suggest, `:init` is called when the combination is loaded while code in `:run` is executed as the combination is started. You simply can leave out a part, then it will be empty. You can comment out lines using `//` at the _beginning_.
