@@ -67,4 +67,4 @@ There are different [event types](https://github.com/Chromecube/abbreviation/blo
 
 # Examples
 
-For examples, have a look at the sidebar! You can find various examples over there.
+For examples, have a look at the sidebar! You can find various examples over there. Some of these may only work on windows as they are platform specific (e.g. using windows system files).
